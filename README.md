@@ -12,8 +12,8 @@ Control a Windows PC from your phone by sending a Telegram voice note or text.
 - Shutdown needs a typed or spoken "ya matikan" within 60 seconds, handled without the model
 
 ## Setup
-1. Run `pasang-ollama.bat` to install Ollama and pull the model.
+1. Run `install-ollama.bat` to install Ollama and pull the model.
 2. Create a bot with @BotFather, then put `BOT_TOKEN` in `.env`.
-3. Run `jalankan.bat`. Send the bot a message to get your ID, set `ALLOWED_ID`, and restart.
+3. Run `run.bat`. Send the bot a message to get your ID, set `ALLOWED_ID`, and restart.
 
 The bot replies in Indonesian.
